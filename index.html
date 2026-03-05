@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Life Map Constellations</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="sky" aria-hidden="true">
+      <div class="nebula nebula-a"></div>
+      <div class="nebula nebula-b"></div>
+      <div id="starfield"></div>
+    </div>
+
+    <div class="app-shell">
+      <header class="hero">
+        <p class="eyebrow">LIFE MAP + MILESTONE CARDS</p>
+        <h1>Turn wins and goals into constellations.</h1>
+        <p>Every milestone becomes a tiny star. Related moments connect into chapters that map your story over time.</p>
+      </header>
+
+      <main class="layout">
+        <section class="control-panel" aria-label="Milestone controls">
+          <h2>New Milestone Star</h2>
+          <form id="milestone-form" autocomplete="off">
+            <label>Title
+              <input id="title" name="title" maxlength="80" placeholder="First Day Without a Brace" required />
+            </label>
+            <label>Chapter / Theme
+              <input id="chapter" name="chapter" maxlength="40" placeholder="Recovery" required />
+            </label>
+            <label>Type
+              <select id="type" name="type">
+                <option value="Goal">Goal</option>
+                <option value="Win">Win</option>
+              </select>
+            </label>
+            <label>Date
+              <input id="date" name="date" type="date" required />
+            </label>
+            <label>Notes
+              <textarea id="notes" name="notes" rows="3" maxlength="220" placeholder="Small context for this moment"></textarea>
+            </label>
+            <button type="submit">Add Star</button>
+          </form>
+
+          <section class="legend">
+            <h3>Constellations</h3>
+            <p>Stars in the same chapter are linked automatically.</p>
+            <div id="chapter-list" class="chapter-list"></div>
+          </section>
+        </section>
+
+        <section class="map-panel" id="map-panel" aria-label="Life map canvas">
+          <canvas id="three-canvas"></canvas>
+          <div id="map-info">Drag to rotate · Scroll to zoom</div>
+          <div id="star-label"></div>
+          <div class="zoom-controls" aria-label="Map zoom controls">
+            <button id="zoom-out" class="zoom-btn" type="button" aria-label="Zoom out">−</button>
+            <span id="zoom-level" class="zoom-level">100%</span>
+            <button id="zoom-in" class="zoom-btn" type="button" aria-label="Zoom in">+</button>
+            <button id="zoom-reset" class="zoom-btn" type="button" aria-label="Reset zoom">Reset</button>
+          </div>
+          <article id="detail-card" class="detail-card hidden" aria-live="polite"></article>
+        </section>
+      </main>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
