@@ -186,8 +186,8 @@ function buildConstellationMesh() {
   milestones.forEach((m) => {
     const col = hexToThreeColor(colorForChapter(m.chapter));
     const isWin = m.type === "Win";
-    const glowSize = isWin ? "22.0" : "16.0";
-    const coreSize = isWin ? "9.0" : "6.5";
+    const glowSize = isWin ? "28.0" : "21.0";
+    const coreSize = isWin ? "13.0" : "10.5";
     const spikeLen = isWin ? 6 : 4;
 
     // Outer glow
