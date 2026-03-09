@@ -1,13 +1,13 @@
 :root {
-  --bg: #03050b;
-  --panel: rgba(12, 15, 27, 0.78);
+  --bg: #04020f;
+  --panel: rgba(10, 8, 28, 0.82);
   --panel-border: rgba(180, 215, 255, 0.16);
   --text: #edf5ff;
   --muted: #9fb0cb;
-  --accent: #6bc6ff;
-  --accent-soft: rgba(107, 198, 255, 0.24);
-  --goal: #6bc6ff;
-  --win: #ffd06a;
+  --accent: #9F2B73;
+  --accent-soft: rgba(159, 43, 115, 0.22);
+  --goal: #F6911E;
+  --win: #FADA4B;
 }
 
 * {
@@ -20,7 +20,7 @@ body {
   min-height: 100%;
   font-family: "Space Grotesk", sans-serif;
   color: var(--text);
-  background: radial-gradient(circle at 50% 40%, #061024 0%, var(--bg) 56%);
+  background: radial-gradient(circle at 50% 40%, #08042a 0%, var(--bg) 56%);
   overflow: hidden;
 }
 
@@ -32,15 +32,16 @@ body {
   z-index: 0;
   background:
     radial-gradient(circle at 22% 30%, rgba(0, 186, 255, 0.16), transparent 38%),
-    radial-gradient(circle at 80% 72%, rgba(120, 70, 255, 0.12), transparent 42%),
-    linear-gradient(150deg, #020307 8%, #02040a 62%, #030714 100%);
+    radial-gradient(circle at 80% 72%, rgba(104, 39, 155, 0.18), transparent 42%),
+    radial-gradient(circle at 55% 85%, rgba(83, 40, 180, 0.12), transparent 35%),
+    linear-gradient(150deg, #020307 8%, #04021a 62%, #060318 100%);
 }
 
 .nebula {
   position: absolute;
   border-radius: 50%;
   filter: blur(55px);
-  opacity: 0.35;
+  opacity: 0.38;
 }
 
 .nebula-a {
@@ -56,7 +57,7 @@ body {
   height: min(44vw, 460px);
   right: 3vw;
   bottom: 9vh;
-  background: radial-gradient(circle, rgba(83, 108, 255, 0.4), transparent 70%);
+  background: radial-gradient(circle, rgba(104, 39, 155, 0.55), transparent 70%);
 }
 
 #starfield {
@@ -205,8 +206,8 @@ textarea {
 button {
   margin-top: 0.3rem;
   padding: 0.62rem 0.8rem;
-  background: linear-gradient(120deg, rgba(70, 145, 255, 0.9), rgba(89, 216, 255, 0.85));
-  color: #00101f;
+  background: linear-gradient(120deg, rgba(104, 39, 155, 0.92), rgba(159, 43, 115, 0.88));
+  color: #f5e6ff;
   font-weight: 700;
   letter-spacing: 0.03em;
   cursor: pointer;
@@ -215,7 +216,7 @@ button {
 
 button:hover {
   transform: translateY(-1px);
-  box-shadow: 0 9px 22px rgba(71, 182, 255, 0.35);
+  box-shadow: 0 9px 22px rgba(159, 43, 115, 0.45);
 }
 
 .legend {
@@ -259,9 +260,10 @@ button:hover {
   overflow: hidden;
   background:
     radial-gradient(circle at 50% 38%, rgba(22, 48, 92, 0.34) 0%, rgba(9, 16, 32, 0.92) 52%, rgba(4, 7, 14, 0.98) 100%),
-    linear-gradient(165deg, rgba(10, 16, 29, 0.95), rgba(4, 7, 14, 0.98));
+    radial-gradient(circle at 85% 90%, rgba(104, 39, 155, 0.18), transparent 45%),
+    linear-gradient(165deg, rgba(10, 16, 29, 0.95), rgba(6, 3, 18, 0.98));
   border: 1px solid rgba(148, 182, 230, 0.2);
-  box-shadow: inset 0 0 40px rgba(105, 152, 230, 0.08), 0 18px 38px rgba(2, 6, 15, 0.4);
+  box-shadow: inset 0 0 40px rgba(104, 39, 155, 0.1), 0 18px 38px rgba(2, 6, 15, 0.4);
   cursor: grab;
 }
 

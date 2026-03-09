@@ -22,7 +22,7 @@ function buildSkyStars(count = 460) {
 
 // ── Milestone data ─────────────────────────────────────────────────────────
 
-const chapterPalette = ["#66c7ff", "#ffb969", "#85ffa1", "#cfa5ff", "#ff93b5", "#8de9ff"];
+const chapterPalette = ["#FADA4B", "#F6911E", "#F06A36", "#D5574D", "#9F2B73", "#68279B"];
 const chapterColor = new Map();
 
 const milestones = [
